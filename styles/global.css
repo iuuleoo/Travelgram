@@ -32,7 +32,7 @@ a {
 }
 
 a:hover {
-  color: var (--brand-color);
+  color: var(--brand-color);
   text-decoration: underline;
 }
 
